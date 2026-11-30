@@ -60,7 +60,7 @@ else:
     df.index.name = 'Rank'
     def grade_color(value):
         return 'color: #34d399; font-weight: bold' if value in ('A','B','C','Pass') else 'color: #fb7185; font-weight: bold'
-    st.dataframe(df.style.applymap(grade_color, subset=['Grade','Status']), use_container_width=True)
+    st.dataframe(df.style.map(grade_color, subset=['Grade','Status']), use_container_width=True)
     left,right = st.columns(2)
     with left:
         st.subheader('Subject averages / 100')
