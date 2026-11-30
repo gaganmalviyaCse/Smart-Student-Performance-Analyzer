@@ -1,0 +1,17 @@
+
+1. Add student  2. Ranking  3. Save CSV  4. Exit
+Choice: Name: Python marks: Mathematics marks: Physics marks: Aarav: Total=255, Percentage=85.00%, Grade=A, Pass
+
+1. Add student  2. Ranking  3. Save CSV  4. Exit
+Choice: Name: Python marks: Mathematics marks: Physics marks: Riya: Total=210, Percentage=70.00%, Grade=B, Pass
+
+1. Add student  2. Ranking  3. Save CSV  4. Exit
+Choice: 1. Aarav - 85.00% (Pass)
+2. Riya - 70.00% (Pass)
+Topper: Aarav
+
+1. Add student  2. Ranking  3. Save CSV  4. Exit
+Choice: Saved students.csv
+
+1. Add student  2. Ranking  3. Save CSV  4. Exit
+Choice: 
